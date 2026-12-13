@@ -7,7 +7,7 @@ import ContactPage from "./pages/ContactPage"
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="min-h-screen bg-bg relative flex flex-col">
         {/* زمینه دکوراتیو */}
         <div className="fixed inset-0 -z-10 pointer-events-none">
